@@ -1,0 +1,6 @@
+Write a description for your experimental clock. How is it novel to you and how might it alter the way you track / keep time? 
+It changes the way people keep track of time with the changing seasons. Each season is about 3 months.
+Describe your design process. Include all three of your design sketches and explain how you’ve ended up choosing one. 
+I was thinking of periods but I thought that was kinda gruesome. Then I was thinking of hair length and I was about to do that, but then I saw the gradient code and I was like, hmmm. I thought it would be cooler and more fun to do that.
+What’s your overall reflection on this assignment? What have you learned throughout the process of designing an unconventional clock?
+I learned how to make time work on p5. Clocks are everywhere.
